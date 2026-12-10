@@ -62,4 +62,4 @@ Se necesita conexión a internet para cargar los tipos de cambio.
 
 ## Autor
 
-[Tu nombre] — Proyecto escolar
+Mayra Gutierrez
